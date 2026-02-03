@@ -1,5 +1,5 @@
 from sqlalchemy import Column, Integer, String, Float
-from app.database.database import Base
+from database.database import Base
 
 class Vehiculo(Base):
 

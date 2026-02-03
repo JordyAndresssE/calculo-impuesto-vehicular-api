@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
-from app.models.vehiculo_model import Vehiculo
-from app.schemas.vehiculo_schema import VehiculoCrear
+from models.vehiculo_model import Vehiculo
+from schemas.vehiculo_schema import VehiculoCrear
 
 class VehiculoRepository:
     def __init__(self, db: Session):
@@ -13,7 +13,14 @@ class VehiculoRepository:
         self.db.refresh(db_vehiculo)
         return db_vehiculo
 
-    def get_vehiculo(self, placa: str):
-        return self.db.query(Vehiculo).filter(Vehiculo.placa == placa).first()
+    def create_vehiculo_con_calculos(self, vehiculo_dict: dict):
+        db_vehiculo = Vehiculo(**vehiculo_dict)
+        self.db.add(db_vehiculo)
+        self.db.commit()
+        self.db.refresh(db_vehiculo)
+        return db_vehiculo
+
+    def get_all_vehiculos(self):
+        return self.db.query(Vehiculo).all()
 
 
