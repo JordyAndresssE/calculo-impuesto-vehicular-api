@@ -1,6 +1,6 @@
 # API de Matriculación Vehicular
 
-Evaluación de la materia de Programación Web (backend). API REST en FastAPI que registra vehículos y calcula su impuesto de matriculación y su código de revisión. El frontend correspondiente está en el repositorio `matriculacion-vehicular-frontend-angular`.
+Evaluación de la materia de Programación Web (backend). API REST en FastAPI que registra vehículos y calcula su impuesto de matriculación y su código de revisión. El frontend correspondiente está en el repositorio `calculo-impuesto-vehicular-web`.
 
 ## Endpoints
 
